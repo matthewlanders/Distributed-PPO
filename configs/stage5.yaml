@@ -1,0 +1,7 @@
+run_name: stage5_infer_latency
+num_actions: 4
+batch_sizes: [1, 8, 32, 128, 256]
+iters: 2000
+warmup: 200
+optimize: false
+use_wandb: false

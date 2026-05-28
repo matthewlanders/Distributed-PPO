@@ -1,0 +1,16 @@
+
+torch>=2.4
+numpy>=1.24,<2.0
+
+envpool>=0.8.4
+gymnasium[atari,accept-rom-license]>=0.29,<1.0
+ale-py>=0.8.1
+autorom[accept-rom-license]>=0.6.1
+opencv-python-headless>=4.8
+
+wandb>=0.16
+pyyaml>=6.0
+pandas>=2.0
+matplotlib>=3.7
+nvidia-ml-py>=12.535
+tensorboard>=2.14

@@ -1,0 +1,8 @@
+env_id: BreakoutNoFrameskip-v4
+run_name: stage0_ppo_atari
+total_steps: 10000000
+num_envs: 8
+num_steps: 128
+learning_rate: 0.00025
+target_return: 50.0
+use_wandb: false

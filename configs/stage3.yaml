@@ -1,0 +1,7 @@
+env_id: Breakout-v5
+run_name: stage3_ddp
+total_steps: 10000000
+num_envs: 64
+num_steps: 128
+learning_rate: 0.00025
+use_wandb: false
